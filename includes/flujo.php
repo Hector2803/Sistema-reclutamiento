@@ -41,7 +41,7 @@ function flujoResultadoTest(PDO $pdo, int $postId): ?array {
 function flujoPostulacion(PDO $pdo, int $postId): ?array {
     $st = $pdo->prepare(
         "SELECT p.id, p.estado, p.etapa_id, p.puntaje_cv, p.cv_detalle, p.val_datos, p.val_docs, p.codigo_seguimiento,
-                e.orden AS orden, e.nombre AS etapa, po.nombres, po.dni, po.correo, po.telefono,
+                e.orden AS orden, e.nombre AS etapa, po.nombres, po.dni, po.correo, po.telefono, po.cv_ruta,
                 c.puesto, c.codigo AS req, c.area_id
            FROM postulaciones p
            INNER JOIN etapas e ON e.id = p.etapa_id

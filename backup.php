@@ -44,6 +44,7 @@ require_once __DIR__ . '/includes/layout_top.php';
   <a href="correo.php">Correo</a>
   <a href="mantenimiento.php">Mantenimiento</a>
   <a href="backup.php" class="on">Backup</a>
+  <a href="monitor_rendimiento.php">Monitor</a>
 </div>
 
 <?php if ($flashOk): ?><div class="aviso aviso-ok"><?= h($flashOk) ?></div><?php endif; ?>

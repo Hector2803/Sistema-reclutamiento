@@ -79,6 +79,7 @@ require_once __DIR__ . '/includes/layout_top.php';
       <span class="ic <?= $p['puntaje_cv'] === null ? 'mal' : ($cvApto ? 'ok' : 'mal') ?>"><?= $cvApto ? '✓' : '✕' ?></span>
       <div class="tx"><strong>2. CV analizado por el sistema</strong>
         <small><?= $p['puntaje_cv'] === null ? 'Sin CV adjunto: el sistema no pudo analizarlo.' : 'Coincidencia con el requerimiento: ' . (int)$p['puntaje_cv'] . '% (mínimo ' . FLUJO_UMBRAL_CV . '%) → ' . ($cvApto ? 'apto' : 'no apto') . '.' ?>
+        <?php if (!empty($p['cv_ruta'])): ?> <a href="ver_cv.php?post=<?= $postId ?>" target="_blank" rel="noopener">Ver CV</a><?php endif; ?>
         <?php if ($p['cv_detalle']): ?> Palabras halladas: <?= $h($p['cv_detalle']) ?>.<?php endif; ?></small></div>
     </div>
     <?php if ($orden === 3 && $activa): ?>

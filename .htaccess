@@ -1,0 +1,19 @@
+# ============================================================
+# SSR - A365 | Seguridad para producción (Apache / XAMPP / hosting)
+# 1) Sin listado de directorios
+# 2) Cabeceras anti-clickjacking / MIME-sniffing
+# 3) Archivos crudos (.sql, .log, ...) nunca se sirven
+# ============================================================
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "same-origin"
+</IfModule>
+
+<FilesMatch "\.(sql|log|ini|env|bak|old|swp|gitignore)$">
+    Require all denied
+</FilesMatch>
+
+ErrorDocument 404 /404.php

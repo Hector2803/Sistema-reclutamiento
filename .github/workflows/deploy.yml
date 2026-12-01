@@ -28,5 +28,6 @@ jobs:
             **/.git*/**
             .github/**
             config/conexion.php
-            uploads/**
-            backups/**
+            uploads/cv/**
+            backups/*.sql
+            backups/*.zip

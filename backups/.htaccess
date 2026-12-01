@@ -1,0 +1,3 @@
+# Respaldos de la base de datos: no publicar por web.
+# La descarga se hace por descargar_backup.php (solo administradores).
+Require all denied

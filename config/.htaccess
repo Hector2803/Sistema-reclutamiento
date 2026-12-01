@@ -1,0 +1,2 @@
+# Configuración del sistema: no publicar por web (incluido por PHP).
+Require all denied

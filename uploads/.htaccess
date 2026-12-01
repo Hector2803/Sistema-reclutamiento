@@ -1,0 +1,3 @@
+# Documentos de los candidatos (CV): no publicar por web.
+# La visualización autorizada se hace por ver_cv.php (con sesión y alcance).
+Require all denied
